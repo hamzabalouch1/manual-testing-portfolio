@@ -6,7 +6,7 @@
 
 A collection of professional QA artifacts demonstrating structured manual testing skills across **Healthcare SaaS** and **E-commerce** domains. All documents follow industry-standard templates aligned with TestRail and Jira workflows.
 
-> These artifacts represent the type of work produced across 4+ years of QA practice including projects in healthcare tech (Randox, ALFA CARE, OGOW Health) and automotive e-commerce (Drive Shops).
+> These artifacts represent the type of work produced across 5+ years of QA practice including projects in healthcare tech (Randox, ALFA CARE, OGOW Health) and automotive e-commerce (Drive Shops).
 
 ---
 
